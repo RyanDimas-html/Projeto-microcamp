@@ -1,0 +1,33 @@
+h1{
+    color:#5E0006;
+    font-size: 40px;
+    text-align: center;
+    border: #5E0006, solid;
+    border-radius: 25px ;
+    
+}
+
+img{
+    border-radius: 30px 10px;
+    margin-top: 50px;
+}
+
+body{
+    background-color:#FFF4EA;
+}
+
+p{
+    text-align: center;
+    color:#5E0006;
+    font-size: x-large;
+    font-weight: bold;
+}
+
+strong{
+    color:#E76F2E;
+}
+
+a{
+
+}
+
